@@ -1,0 +1,67 @@
+-- Task 2 Activity 1
+-- Inventory Reconciliation
+-- Warehouse Stock Discrepancies and Supplier Backlogs
+
+CREATE DATABASE inventory_reconciliation;
+
+
+-- Create warehouse discrepancy table
+
+CREATE TABLE warehouse_discrepancies (
+    discrepancy_log_id VARCHAR(100),
+    sku_number VARCHAR(50),
+    route_exception_id VARCHAR(50),
+    wms_recorded_quantity NUMERIC,
+    physical_counted_quantity NUMERIC,
+    discrepancy_variance_units NUMERIC,
+    calculated_variance NUMERIC,
+    discrepancy_reason_code VARCHAR(100),
+    reconciliation_status VARCHAR(100),
+    audit_severity_level VARCHAR(100),
+    warehouse_facility_id VARCHAR(100)
+);
+
+-- Reconcile warehouse discrepancies with supplier backlogs by route
+-- Aggregate each table first to avoid double-counting
+
+WITH warehouse_summary AS (
+    SELECT
+        route_exception_id,
+        COUNT(*) AS warehouse_discrepancy_records,
+        SUM(ABS(calculated_variance)) AS total_absolute_variance
+    FROM warehouse_discrepancies
+    GROUP BY route_exception_id
+),
+supplier_summary AS (
+    SELECT
+        route_id,
+        COUNT(*) AS supplier_order_records,
+        AVG(backlog_duration_days) AS average_backlog_days
+    FROM supplier_backlogs
+    GROUP BY route_id
+)
+SELECT
+    w.route_exception_id,
+    w.warehouse_discrepancy_records,
+    w.total_absolute_variance,
+    s.supplier_order_records,
+    s.average_backlog_days
+FROM warehouse_summary w
+INNER JOIN supplier_summary s
+    ON w.route_exception_id = s.route_id
+ORDER BY w.total_absolute_variance DESC;
+
+-- Identify the 20 largest warehouse stock discrepancies
+
+SELECT
+    discrepancy_log_id,
+    sku_number,
+    route_exception_id,
+    wms_recorded_quantity,
+    physical_counted_quantity,
+    discrepancy_variance_units,
+    calculated_variance,
+    discrepancy_reason_code
+FROM warehouse_discrepancies
+ORDER BY ABS(calculated_variance) DESC
+LIMIT 20;
