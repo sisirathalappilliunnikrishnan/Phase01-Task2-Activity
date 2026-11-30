@@ -1,0 +1,76 @@
+
+PURCHASE ORDER BACKLOG AUDIT
+AUDIT QUERY AND TRANSFORMATION LOG
+
+Project: Integrated Logistics and Customs Compliance Optimization
+Activity: Activity 5
+Date prepared: 30 November 2026
+
+1. SOURCE DATASETS
+- supplier_purchase_order_backlogs.csv
+- freight_forwarding_document_tracking_matrix.xlsx
+- warehouse_stock_discrepancy_logs.csv
+- supplier_consignment_disruption_alerts.json
+
+2. DATASET SIZES
+- Purchase orders: 55,000 records
+- Freight tracker: 15,000 records
+- Warehouse discrepancies: 55,000 records
+- Carrier alerts: 250 records
+
+3. TRANSFORMATIONS
+- Loaded CSV files using pandas.
+- Loaded freight records from Excel.
+- Extracted nested carrier alert records from JSON.
+- Normalised mixed-format purchase-order dates.
+- Converted backlog_duration_days to numeric.
+- Calculated reported backlog age in hours by multiplying
+  backlog_duration_days by 24.
+- Flagged orders exceeding 72 hours.
+- Flagged requested delivery dates earlier than placement dates.
+- Aggregated warehouse discrepancy records by route identifier.
+- Joined warehouse aggregates to purchase orders using
+  exact route_id and route_exception_id matches.
+- Added order-level remediation priorities, evidence notes
+  and recommended actions.
+
+4. AUDIT RESULTS
+- Total purchase orders: 55,000
+- Reported backlog over 72 hours: 48,978
+- Critical supply-chain orders: 27,409
+- Non-critical supply-chain orders: 27,591
+- Date sequence exceptions: 27,474
+- Warehouse route matches: 34,310
+- Purchase orders without warehouse route matches: 20,690
+
+5. MATCHING LIMITATIONS
+- Freight tracker did not provide a verified purchase-order
+  reference for individual order matching.
+- Carrier alerts did not provide a reliable purchase-order
+  reference for individual order matching.
+- Warehouse matches are route-level evidence, not proof
+  of individual purchase-order causation.
+- No unsupported freight or carrier matches were invented.
+
+6. DATE COVERAGE
+- Purchase-order records: 1 January 2023 to 19 June 2025.
+- Freight document records: 1 January 2023 to 19 June 2025.
+- Warehouse records: 1 January 2023 to 19 June 2025.
+- Carrier alerts: 12 October 2023 to 5 February 2024.
+
+7. IMPORTANT LIMITATIONS
+- The 72-hour test uses source-reported backlog duration.
+- No confirmed audit snapshot date was supplied.
+- Invalid date sequences require source-document validation.
+- The datasets do not represent one complete calendar quarter.
+- Carrier response and resolution performance cannot be
+  independently calculated without consistent timestamps.
+
+8. OUTPUT FILES
+- Purchase Order Backlog Audit.csv
+- Backlog Remediation Plan.odt
+- Quarterly Logistics Performance Summary.pdf
+- Four supporting KPI PNG charts
+- Audit Query and Transformation Log.txt
+
+END OF LOG
