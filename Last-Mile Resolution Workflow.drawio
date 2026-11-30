@@ -1,0 +1,139 @@
+<mxfile host="app.diagrams.net" agent="ChatGPT">
+  <diagram id="last-mile-workflow" name="Last-Mile Resolution Workflow">
+    <mxGraphModel dx="1525" dy="919" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="2200" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="start" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;" value="START&lt;br&gt;Delivery disruption detected" vertex="1">
+          <mxGeometry height="70" width="300" x="690" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="log" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="1. LOG INCIDENT&lt;br&gt;Record deviation timestamp, carrier name and shipment ID" vertex="1">
+          <mxGeometry height="90" width="400" x="640" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="verify" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="2. VERIFY STATUS&lt;br&gt;Check automated telemetry, shipment records and PostgreSQL stock data. Check 15-minute database update cycle." vertex="1">
+          <mxGeometry height="110" width="460" x="610" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="yWq4p9nIOK6wRYAfwEPf-1" edge="1" parent="1" source="confirmed" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="monitor" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="confirmed" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;" value="Is the disruption confirmed?" vertex="1">
+          <mxGeometry height="100" width="300" x="690" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="monitor" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="NO — Continue monitoring&lt;br&gt;Record findings and recheck telemetry" vertex="1">
+          <mxGeometry height="90" width="330" x="230" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="route" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="3. ROUTE ANALYSIS&lt;br&gt;Use QGIS to identify bottlenecks, delivery zones and alternative routes" vertex="1">
+          <mxGeometry height="100" width="460" x="610" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="contact" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="4. CONTACT CARRIER&lt;br&gt;Contact carrier dispatch within 30 minutes. Request verified physical location and recovery timeline." vertex="1">
+          <mxGeometry height="110" width="460" x="610" y="750" as="geometry" />
+        </mxCell>
+        <mxCell id="yWq4p9nIOK6wRYAfwEPf-4" edge="1" parent="1" source="fourhour" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="450.0000000000002" y="975" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yWq4p9nIOK6wRYAfwEPf-7" edge="1" parent="1" source="fourhour" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1230" y="975" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yWq4p9nIOK6wRYAfwEPf-9" edge="1" parent="1" source="fourhour" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="seventy" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fourhour" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;" value="Has the 4-hour emergency threshold been exceeded?" vertex="1">
+          <mxGeometry height="110" width="330" x="675" y="920" as="geometry" />
+        </mxCell>
+        <mxCell id="escalate" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="YES — Escalate to logistics management&lt;br&gt;Document the escalation and response" vertex="1">
+          <mxGeometry height="100" width="360" x="80" y="935" as="geometry" />
+        </mxCell>
+        <mxCell id="monitorresponse" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="NO — Continue monitoring carrier response" vertex="1">
+          <mxGeometry height="90" width="360" x="1250" y="930" as="geometry" />
+        </mxCell>
+        <mxCell id="yWq4p9nIOK6wRYAfwEPf-11" edge="1" parent="1" source="seventy" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="465.0000000000002" y="1140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seventy" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;" value="Is a breach of the 72-hour maximum shipment lead time confirmed?" vertex="1">
+          <mxGeometry height="140" width="315" x="682.5" y="1070" as="geometry" />
+        </mxCell>
+        <mxCell id="alert" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="YES — Trigger immediate emergency alert&lt;br&gt;Notify relevant stakeholders and update workflow" vertex="1">
+          <mxGeometry height="100" width="360" x="80" y="1110" as="geometry" />
+        </mxCell>
+        <mxCell id="recovery" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="5. IMPLEMENT RECOVERY&lt;br&gt;Coordinate carrier recovery, secondary dispatch or alternative routing" vertex="1">
+          <mxGeometry height="100" width="460" x="610" y="1280" as="geometry" />
+        </mxCell>
+        <mxCell id="db" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="6. DATABASE RECONCILIATION&lt;br&gt;Update PostgreSQL shipment status and reconcile warehouse inventory" vertex="1">
+          <mxGeometry height="100" width="460" x="610" y="1430" as="geometry" />
+        </mxCell>
+        <mxCell id="delivered" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;" value="Has delivery been verified?" vertex="1">
+          <mxGeometry height="100" width="300" x="690" y="1590" as="geometry" />
+        </mxCell>
+        <mxCell id="recoveragain" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="NO — Continue recovery and monitoring" vertex="1">
+          <mxGeometry height="90" width="340" x="1180" y="1595" as="geometry" />
+        </mxCell>
+        <mxCell id="close" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="7. CLOSE INCIDENT&lt;br&gt;Confirm delivery, archive communications, record resolution and close incident ticket" vertex="1">
+          <mxGeometry height="100" width="460" x="610" y="1760" as="geometry" />
+        </mxCell>
+        <mxCell id="report" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="8. WEEKLY REPORTING&lt;br&gt;Report disruption trends, escalations, 72-hour deviations and recovery performance" vertex="1">
+          <mxGeometry height="100" width="460" x="610" y="1920" as="geometry" />
+        </mxCell>
+        <mxCell id="end" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;" value="END — INCIDENT RESOLVED" vertex="1">
+          <mxGeometry height="70" width="300" x="690" y="2080" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="start" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="log" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="log" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="verify" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="verify" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="confirmed" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="confirmed" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="route" value="YES">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="route" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="contact" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="contact" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="fourhour" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e14" edge="1" parent="1" source="seventy" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="recovery" value="NO">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e16" edge="1" parent="1" source="recovery" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="db" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e17" edge="1" parent="1" source="db" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="delivered" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e18" edge="1" parent="1" source="delivered" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="recoveragain" value="NO">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e20" edge="1" parent="1" source="delivered" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="close" value="YES">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e21" edge="1" parent="1" source="close" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="report" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e22" edge="1" parent="1" source="report" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="end" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="yWq4p9nIOK6wRYAfwEPf-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="NO" vertex="1">
+          <mxGeometry height="30" width="60" x="610" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="yWq4p9nIOK6wRYAfwEPf-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="YES" vertex="1">
+          <mxGeometry height="30" width="60" x="550" y="920" as="geometry" />
+        </mxCell>
+        <mxCell id="yWq4p9nIOK6wRYAfwEPf-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="NO" vertex="1">
+          <mxGeometry height="30" width="60" x="1063" y="920" as="geometry" />
+        </mxCell>
+        <mxCell id="yWq4p9nIOK6wRYAfwEPf-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="YES" vertex="1">
+          <mxGeometry height="30" width="60" x="550" y="1080" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
