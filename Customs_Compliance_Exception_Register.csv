@@ -1,0 +1,751 @@
+Shipment Tracking ID,Exception Type,Documentation Completeness,Electronic Signature Verified,Discrepancy Flag,Archival Status Severity,Severity,Recommended Corrective Action
+STI-000001,Discrepancy flagged,57.2,Yes,Yes,Missing,High,Investigate discrepancy
+STI-000002,Discrepancy flagged,7.3,Yes,Yes,Expired,Medium,Investigate discrepancy
+STI-000003,Archive issue,56.2,Yes,No,Expired,Medium,Correct archive status
+STI-000004,Signature not verified,54.1,No,No,Expired,High,Verify electronic signature
+STI-000005,Signature not verified,31.9,No,No,Uploaded,High,Verify electronic signature
+STI-000006,Discrepancy flagged,78.7,Yes,Yes,Not-Applicable,Medium,Investigate discrepancy
+STI-000007,Signature not verified,41.4,No,Yes,Not-Applicable,High,Verify electronic signature
+STI-000008,Archive issue,58.2,Yes,No,Expired,Medium,Correct archive status
+STI-000009,Discrepancy flagged,19.9,Yes,Yes,Linked,Medium,Investigate discrepancy
+STI-000010,Signature not verified,10.1,No,Yes,Uploaded,High,Verify electronic signature
+STI-000011,Other review required,54.5,Yes,No,Pending-Encryption,Low,Manual compliance review
+STI-000012,Other review required,4.6,Yes,No,Not-Applicable,Low,Manual compliance review
+STI-000013,Discrepancy flagged,57.6,Yes,Yes,Expired,Medium,Investigate discrepancy
+STI-000014,Other review required,33.1,Yes,No,Pending-Encryption,Low,Manual compliance review
+STI-000015,Discrepancy flagged,22.2,Yes,Yes,Expired,Medium,Investigate discrepancy
+STI-000016,Discrepancy flagged,77,Yes,Yes,Uploaded,Medium,Investigate discrepancy
+STI-000017,Discrepancy flagged,28.7,Yes,Yes,Uploaded,Medium,Investigate discrepancy
+STI-000018,Other review required,96,Yes,No,Not-Applicable,Low,Manual compliance review
+STI-000019,Archive issue,77,Yes,No,Expired,Medium,Correct archive status
+STI-000020,Discrepancy flagged,30.2,Yes,Yes,Not-Applicable,Medium,Investigate discrepancy
+STI-000021,Other review required,96.4,Yes,No,Pending-Encryption,Low,Manual compliance review
+STI-000022,Discrepancy flagged,72.5,Yes,Yes,Not-Applicable,Medium,Investigate discrepancy
+STI-000023,Discrepancy flagged,34.5,Yes,Yes,Expired,Medium,Investigate discrepancy
+STI-000024,Archive issue,23.8,Yes,No,Expired,Medium,Correct archive status
+STI-000025,Signature not verified,22.9,No,No,Not-Applicable,High,Verify electronic signature
+STI-000026,Signature not verified,49.9,No,No,Uploaded,High,Verify electronic signature
+STI-000027,Signature not verified,7.8,No,Yes,Uploaded,High,Verify electronic signature
+STI-000028,Signature not verified,22,No,Yes,Not-Applicable,High,Verify electronic signature
+STI-000029,Discrepancy flagged,61.4,Yes,Yes,Not-Applicable,Medium,Investigate discrepancy
+STI-000030,Signature not verified,95.5,No,Yes,Uploaded,High,Verify electronic signature
+STI-000031,Signature not verified,61.4,No,No,Uploaded,High,Verify electronic signature
+STI-000032,Other review required,28.9,Yes,No,Uploaded,Low,Manual compliance review
+STI-000033,Signature not verified,52.4,No,No,Expired,High,Verify electronic signature
+STI-000034,Other review required,65.8,Yes,No,Not-Applicable,Low,Manual compliance review
+STI-000035,Archive issue,49.2,Yes,No,Missing,High,Correct archive status
+STI-000036,Signature not verified,67.6,No,No,Uploaded,High,Verify electronic signature
+STI-000037,Discrepancy flagged,6,Yes,Yes,Expired,Medium,Investigate discrepancy
+STI-000038,Signature not verified,85.9,No,Yes,Expired,High,Verify electronic signature
+STI-000039,Signature not verified,73.8,No,No,Uploaded,High,Verify electronic signature
+STI-000040,Signature not verified,15.6,No,Yes,Expired,High,Verify electronic signature
+STI-000041,Discrepancy flagged,55.5,Yes,Yes,Not-Applicable,Medium,Investigate discrepancy
+STI-000042,Signature not verified,69.8,No,Yes,Uploaded,High,Verify electronic signature
+STI-000043,Signature not verified,41.8,No,No,Missing,High,Verify electronic signature
+STI-000044,Other review required,85.1,Yes,No,Uploaded,Low,Manual compliance review
+STI-000045,Signature not verified,5.6,No,Yes,Not-Applicable,High,Verify electronic signature
+STI-000046,Signature not verified,32.6,No,Yes,Not-Applicable,High,Verify electronic signature
+STI-000047,Signature not verified,66.9,No,Yes,Missing,High,Verify electronic signature
+STI-000048,Signature not verified,45.7,No,Yes,Uploaded,High,Verify electronic signature
+STI-000049,Signature not verified,18.4,No,No,Uploaded,High,Verify electronic signature
+STI-000050,Signature not verified,2.6,No,No,Uploaded,High,Verify electronic signature
+STI-000051,Signature not verified,61.9,No,Yes,Uploaded,High,Verify electronic signature
+STI-000052,Discrepancy flagged,90.2,Yes,Yes,Pending-Encryption,Medium,Investigate discrepancy
+STI-000053,Signature not verified,47.5,No,Yes,Expired,High,Verify electronic signature
+STI-000054,Signature not verified,30.9,No,No,Uploaded,High,Verify electronic signature
+STI-000055,Discrepancy flagged,38.4,Yes,Yes,Not-Applicable,Medium,Investigate discrepancy
+STI-000056,Signature not verified,31.4,No,No,Not-Applicable,High,Verify electronic signature
+STI-000057,Signature not verified,61.7,No,No,Missing,High,Verify electronic signature
+STI-000058,Signature not verified,68.6,No,Yes,Pending-Encryption,High,Verify electronic signature
+STI-000059,Discrepancy flagged,72.8,Yes,Yes,Pending-Encryption,Medium,Investigate discrepancy
+STI-000060,Signature not verified,6.6,No,No,Not-Applicable,High,Verify electronic signature
+STI-000061,Other review required,56.5,Yes,No,Not-Applicable,Low,Manual compliance review
+STI-000062,Other review required,53.8,Yes,No,Not-Applicable,Low,Manual compliance review
+STI-000063,Archive issue,19.5,Yes,No,Expired,Medium,Correct archive status
+STI-000064,Discrepancy flagged,64.8,Yes,Yes,Expired,Medium,Investigate discrepancy
+STI-000065,Signature not verified,89.9,No,No,Linked,High,Verify electronic signature
+STI-000066,Signature not verified,59.7,No,No,Expired,High,Verify electronic signature
+STI-000067,Signature not verified,93.2,No,Yes,Expired,High,Verify electronic signature
+STI-000068,Other review required,91.5,Yes,No,Not-Applicable,Low,Manual compliance review
+STI-000069,Signature not verified,23.4,No,Yes,Uploaded,High,Verify electronic signature
+STI-000070,Discrepancy flagged,19.8,Yes,Yes,Uploaded,Medium,Investigate discrepancy
+STI-000071,Signature not verified,11.6,No,No,Expired,High,Verify electronic signature
+STI-000072,Signature not verified,51.2,No,Yes,Expired,High,Verify electronic signature
+STI-000073,Signature not verified,80.7,No,No,Expired,High,Verify electronic signature
+STI-000074,Signature not verified,76.2,No,No,Uploaded,High,Verify electronic signature
+STI-000075,Signature not verified,73.2,No,No,Missing,High,Verify electronic signature
+STI-000076,Discrepancy flagged,36.8,Yes,Yes,Pending-Encryption,Medium,Investigate discrepancy
+STI-000077,Signature not verified,87.1,No,No,Not-Applicable,High,Verify electronic signature
+STI-000078,Signature not verified,77.8,No,Yes,Uploaded,High,Verify electronic signature
+STI-000079,Signature not verified,6.7,No,Yes,Uploaded,High,Verify electronic signature
+STI-000080,Discrepancy flagged,7.3,Yes,Yes,Uploaded,Medium,Investigate discrepancy
+STI-000081,Signature not verified,28.8,No,Yes,Uploaded,High,Verify electronic signature
+STI-000082,Signature not verified,35.6,No,Yes,Uploaded,High,Verify electronic signature
+STI-000083,Signature not verified,93.4,No,Yes,Not-Applicable,High,Verify electronic signature
+STI-000084,Signature not verified,21.8,No,Yes,Linked,High,Verify electronic signature
+STI-000085,Other review required,45.8,Yes,No,Linked,Low,Manual compliance review
+STI-000086,Other review required,19.1,Yes,No,Not-Applicable,Low,Manual compliance review
+STI-000087,Signature not verified,93.5,No,Yes,Linked,High,Verify electronic signature
+STI-000088,Archive issue,32.9,Yes,No,Expired,Medium,Correct archive status
+STI-000089,Archive issue,45.1,Yes,No,Expired,Medium,Correct archive status
+STI-000090,Signature not verified,5.4,No,No,Uploaded,High,Verify electronic signature
+STI-000091,Other review required,65.4,Yes,No,Uploaded,Low,Manual compliance review
+STI-000092,Discrepancy flagged,56.8,Yes,Yes,Uploaded,Medium,Investigate discrepancy
+STI-000093,Discrepancy flagged,4.6,Yes,Yes,Not-Applicable,Medium,Investigate discrepancy
+STI-000094,Signature not verified,60.8,No,Yes,Not-Applicable,High,Verify electronic signature
+STI-000095,Signature not verified,4.4,No,No,Missing,High,Verify electronic signature
+STI-000096,Signature not verified,8.2,No,No,Not-Applicable,High,Verify electronic signature
+STI-000097,Signature not verified,52.3,No,Yes,Expired,High,Verify electronic signature
+STI-000098,Discrepancy flagged,50.7,Yes,Yes,Expired,Medium,Investigate discrepancy
+STI-000099,Other review required,88.2,Yes,No,Not-Applicable,Low,Manual compliance review
+STI-000100,Discrepancy flagged,63.6,Yes,Yes,Linked,Medium,Investigate discrepancy
+STI-000101,Signature not verified,76.8,No,Yes,Not-Applicable,High,Verify electronic signature
+STI-000102,Discrepancy flagged,82.1,Yes,Yes,Not-Applicable,Medium,Investigate discrepancy
+STI-000103,Signature not verified,62.3,No,Yes,Pending-Encryption,High,Verify electronic signature
+STI-000104,Signature not verified,94.4,No,Yes,Uploaded,High,Verify electronic signature
+STI-000105,Discrepancy flagged,18.3,Yes,Yes,Linked,Medium,Investigate discrepancy
+STI-000106,Signature not verified,81.5,No,Yes,Linked,High,Verify electronic signature
+STI-000107,Signature not verified,35.4,No,No,Uploaded,High,Verify electronic signature
+STI-000108,Signature not verified,40,No,No,Uploaded,High,Verify electronic signature
+STI-000109,Other review required,67.1,Yes,No,Linked,Low,Manual compliance review
+STI-000110,Signature not verified,89.7,No,Yes,Uploaded,High,Verify electronic signature
+STI-000111,Discrepancy flagged,17.9,Yes,Yes,Missing,High,Investigate discrepancy
+STI-000112,Signature not verified,19.5,No,Yes,Linked,High,Verify electronic signature
+STI-000113,Archive issue,67.8,Yes,No,Expired,Medium,Correct archive status
+STI-000114,Signature not verified,84.7,No,No,Uploaded,High,Verify electronic signature
+STI-000115,Signature not verified,73.6,No,Yes,Pending-Encryption,High,Verify electronic signature
+STI-000116,Discrepancy flagged,22.7,Yes,Yes,Not-Applicable,Medium,Investigate discrepancy
+STI-000117,Signature not verified,22.3,No,No,Uploaded,High,Verify electronic signature
+STI-000118,Signature not verified,17.2,No,Yes,Not-Applicable,High,Verify electronic signature
+STI-000119,Discrepancy flagged,85.6,Yes,Yes,Linked,Medium,Investigate discrepancy
+STI-000120,Signature not verified,67,No,Yes,Expired,High,Verify electronic signature
+STI-000121,Signature not verified,21.9,No,No,Uploaded,High,Verify electronic signature
+STI-000122,Signature not verified,96.2,No,No,Not-Applicable,High,Verify electronic signature
+STI-000123,Discrepancy flagged,12.5,Yes,Yes,Not-Applicable,Medium,Investigate discrepancy
+STI-000124,Discrepancy flagged,92,Yes,Yes,Uploaded,Medium,Investigate discrepancy
+STI-000125,Discrepancy flagged,51.5,Yes,Yes,Uploaded,Medium,Investigate discrepancy
+STI-000126,Archive issue,64.2,Yes,No,Missing,High,Correct archive status
+STI-000127,Discrepancy flagged,94.6,Yes,Yes,Missing,High,Investigate discrepancy
+STI-000128,Other review required,99.9,Yes,No,Not-Applicable,Low,Manual compliance review
+STI-000129,Signature not verified,30.1,No,Yes,Linked,High,Verify electronic signature
+STI-000130,Archive issue,32.4,Yes,No,Missing,High,Correct archive status
+STI-000131,Signature not verified,26.4,No,Yes,Not-Applicable,High,Verify electronic signature
+STI-000132,Archive issue,73,Yes,No,Missing,High,Correct archive status
+STI-000133,Signature not verified,47.1,No,No,Not-Applicable,High,Verify electronic signature
+STI-000134,Other review required,61.6,Yes,No,Not-Applicable,Low,Manual compliance review
+STI-000135,Signature not verified,82.3,No,Yes,Uploaded,High,Verify electronic signature
+STI-000136,Signature not verified,15.5,No,No,Pending-Encryption,High,Verify electronic signature
+STI-000137,Discrepancy flagged,36,Yes,Yes,Uploaded,Medium,Investigate discrepancy
+STI-000138,Signature not verified,6.4,No,Yes,Pending-Encryption,High,Verify electronic signature
+STI-000139,Discrepancy flagged,73,Yes,Yes,Pending-Encryption,Medium,Investigate discrepancy
+STI-000140,Other review required,39.1,Yes,No,Pending-Encryption,Low,Manual compliance review
+STI-000141,Incomplete documentation,0.5,Yes,Yes,Not-Applicable,High,Request missing documents
+STI-000142,Archive issue,45,Yes,No,Missing,High,Correct archive status
+STI-000143,Signature not verified,21.9,No,Yes,Uploaded,High,Verify electronic signature
+STI-000144,Other review required,26.3,Yes,No,Pending-Encryption,Low,Manual compliance review
+STI-000145,Discrepancy flagged,29.1,Yes,Yes,Expired,Medium,Investigate discrepancy
+STI-000146,Signature not verified,23.4,No,No,Uploaded,High,Verify electronic signature
+STI-000147,Archive issue,80.5,Yes,No,Missing,High,Correct archive status
+STI-000148,Other review required,66.3,Yes,No,Not-Applicable,Low,Manual compliance review
+STI-000149,Other review required,60.6,Yes,No,Not-Applicable,Low,Manual compliance review
+STI-000150,Signature not verified,12.7,No,Yes,Linked,High,Verify electronic signature
+STI-000151,Signature not verified,22.2,No,No,Missing,High,Verify electronic signature
+STI-000152,Signature not verified,65.8,No,Yes,Expired,High,Verify electronic signature
+STI-000153,Signature not verified,36,No,Yes,Uploaded,High,Verify electronic signature
+STI-000154,Discrepancy flagged,10.6,Yes,Yes,Missing,High,Investigate discrepancy
+STI-000155,Signature not verified,90.2,No,Yes,Linked,High,Verify electronic signature
+STI-000156,Discrepancy flagged,5.5,Yes,Yes,Expired,Medium,Investigate discrepancy
+STI-000157,Signature not verified,98.6,No,Yes,Not-Applicable,High,Verify electronic signature
+STI-000158,Other review required,11.8,Yes,No,Uploaded,Low,Manual compliance review
+STI-000159,Discrepancy flagged,88.4,Yes,Yes,Pending-Encryption,Medium,Investigate discrepancy
+STI-000160,Signature not verified,94,No,No,Uploaded,High,Verify electronic signature
+STI-000161,Signature not verified,87.8,No,Yes,Expired,High,Verify electronic signature
+STI-000162,Signature not verified,41.4,No,No,Uploaded,High,Verify electronic signature
+STI-000163,Discrepancy flagged,76.6,Yes,Yes,Uploaded,Medium,Investigate discrepancy
+STI-000164,Signature not verified,77.7,No,Yes,Uploaded,High,Verify electronic signature
+STI-000165,Signature not verified,97,No,Yes,Uploaded,High,Verify electronic signature
+STI-000166,Incomplete documentation,0,Yes,Yes,Expired,High,Request missing documents
+STI-000167,Signature not verified,4.1,No,No,Pending-Encryption,High,Verify electronic signature
+STI-000168,Discrepancy flagged,83.3,Yes,Yes,Pending-Encryption,Medium,Investigate discrepancy
+STI-000169,Other review required,84.8,Yes,No,Linked,Low,Manual compliance review
+STI-000170,Other review required,17.8,Yes,No,Pending-Encryption,Low,Manual compliance review
+STI-000171,Signature not verified,94,No,Yes,Uploaded,High,Verify electronic signature
+STI-000172,Signature not verified,69.5,No,No,Not-Applicable,High,Verify electronic signature
+STI-000173,Discrepancy flagged,76.4,Yes,Yes,Not-Applicable,Medium,Investigate discrepancy
+STI-000174,Signature not verified,76.4,No,Yes,Expired,High,Verify electronic signature
+STI-000175,Discrepancy flagged,92.8,Yes,Yes,Uploaded,Medium,Investigate discrepancy
+STI-000176,Signature not verified,96.3,No,Yes,Not-Applicable,High,Verify electronic signature
+STI-000177,Archive issue,47.8,Yes,No,Expired,Medium,Correct archive status
+STI-000178,Signature not verified,77,No,Yes,Not-Applicable,High,Verify electronic signature
+STI-000179,Signature not verified,31.9,No,Yes,Uploaded,High,Verify electronic signature
+STI-000180,Discrepancy flagged,54.8,Yes,Yes,Linked,Medium,Investigate discrepancy
+STI-000181,Discrepancy flagged,11.1,Yes,Yes,Not-Applicable,Medium,Investigate discrepancy
+STI-000182,Other review required,43.1,Yes,No,Pending-Encryption,Low,Manual compliance review
+STI-000183,Signature not verified,82.1,No,Yes,Pending-Encryption,High,Verify electronic signature
+STI-000184,Signature not verified,9.8,No,Yes,Expired,High,Verify electronic signature
+STI-000185,Signature not verified,9.9,No,Yes,Uploaded,High,Verify electronic signature
+STI-000186,Discrepancy flagged,11.2,Yes,Yes,Uploaded,Medium,Investigate discrepancy
+STI-000187,Archive issue,19.5,Yes,No,Expired,Medium,Correct archive status
+STI-000188,Signature not verified,89,No,Yes,Uploaded,High,Verify electronic signature
+STI-000189,Discrepancy flagged,94.6,Yes,Yes,Missing,High,Investigate discrepancy
+STI-000190,Signature not verified,30,No,Yes,Expired,High,Verify electronic signature
+STI-000191,Signature not verified,90.9,No,Yes,Not-Applicable,High,Verify electronic signature
+STI-000192,Signature not verified,64.3,No,No,Expired,High,Verify electronic signature
+STI-000193,Signature not verified,48.7,No,Yes,Missing,High,Verify electronic signature
+STI-000194,Signature not verified,81.8,No,No,Uploaded,High,Verify electronic signature
+STI-000195,Signature not verified,87,No,No,Not-Applicable,High,Verify electronic signature
+STI-000196,Other review required,57.4,Yes,No,Pending-Encryption,Low,Manual compliance review
+STI-000197,Discrepancy flagged,35.9,Yes,Yes,Not-Applicable,Medium,Investigate discrepancy
+STI-000198,Signature not verified,45,No,No,Uploaded,High,Verify electronic signature
+STI-000199,Other review required,17.5,Yes,No,Pending-Encryption,Low,Manual compliance review
+STI-000200,Signature not verified,40.9,No,No,Uploaded,High,Verify electronic signature
+STI-000201,Other review required,27.5,Yes,No,Linked,Low,Manual compliance review
+STI-000202,Signature not verified,20.4,No,No,Linked,High,Verify electronic signature
+STI-000203,Discrepancy flagged,68.3,Yes,Yes,Uploaded,Medium,Investigate discrepancy
+STI-000204,Other review required,49.7,Yes,No,Not-Applicable,Low,Manual compliance review
+STI-000205,Discrepancy flagged,85.9,Yes,Yes,Uploaded,Medium,Investigate discrepancy
+STI-000206,Signature not verified,33.7,No,No,Uploaded,High,Verify electronic signature
+STI-000207,Signature not verified,32.6,No,Yes,Uploaded,High,Verify electronic signature
+STI-000208,Discrepancy flagged,3.2,Yes,Yes,Uploaded,Medium,Investigate discrepancy
+STI-000209,Other review required,42.4,Yes,No,Uploaded,Low,Manual compliance review
+STI-000210,Signature not verified,11.7,No,No,Uploaded,High,Verify electronic signature
+STI-000211,Other review required,38.4,Yes,No,Not-Applicable,Low,Manual compliance review
+STI-000212,Discrepancy flagged,45.9,Yes,Yes,Linked,Medium,Investigate discrepancy
+STI-000213,Signature not verified,81.5,No,No,Linked,High,Verify electronic signature
+STI-000214,Signature not verified,13.5,No,Yes,Expired,High,Verify electronic signature
+STI-000215,Signature not verified,80.2,No,No,Not-Applicable,High,Verify electronic signature
+STI-000216,Discrepancy flagged,16.5,Yes,Yes,Not-Applicable,Medium,Investigate discrepancy
+STI-000217,Discrepancy flagged,5.2,Yes,Yes,Not-Applicable,Medium,Investigate discrepancy
+STI-000218,Discrepancy flagged,29.4,Yes,Yes,Uploaded,Medium,Investigate discrepancy
+STI-000219,Discrepancy flagged,74.1,Yes,Yes,Not-Applicable,Medium,Investigate discrepancy
+STI-000220,Other review required,5.6,Yes,No,Uploaded,Low,Manual compliance review
+STI-000221,Other review required,69.6,Yes,No,Pending-Encryption,Low,Manual compliance review
+STI-000222,Signature not verified,23.1,No,No,Uploaded,High,Verify electronic signature
+STI-000223,Other review required,58,Yes,No,Uploaded,Low,Manual compliance review
+STI-000224,Discrepancy flagged,8.4,Yes,Yes,Not-Applicable,Medium,Investigate discrepancy
+STI-000225,Signature not verified,7.3,No,No,Pending-Encryption,High,Verify electronic signature
+STI-000226,Discrepancy flagged,79.6,Yes,Yes,Uploaded,Medium,Investigate discrepancy
+STI-000227,Discrepancy flagged,82.7,Yes,Yes,Uploaded,Medium,Investigate discrepancy
+STI-000228,Other review required,6.3,Yes,No,Uploaded,Low,Manual compliance review
+STI-000229,Signature not verified,44.9,No,Yes,Linked,High,Verify electronic signature
+STI-000230,Discrepancy flagged,99.6,Yes,Yes,Not-Applicable,Medium,Investigate discrepancy
+STI-000231,Signature not verified,7.3,No,No,Expired,High,Verify electronic signature
+STI-000232,Signature not verified,16.5,No,Yes,Uploaded,High,Verify electronic signature
+STI-000233,Other review required,91.4,Yes,No,Not-Applicable,Low,Manual compliance review
+STI-000234,Discrepancy flagged,49.3,Yes,Yes,Not-Applicable,Medium,Investigate discrepancy
+STI-000235,Signature not verified,59.4,No,No,Not-Applicable,High,Verify electronic signature
+STI-000236,Other review required,54.5,Yes,No,Uploaded,Low,Manual compliance review
+STI-000237,Signature not verified,14,No,No,Uploaded,High,Verify electronic signature
+STI-000238,Archive issue,76.9,Yes,No,Expired,Medium,Correct archive status
+STI-000239,Signature not verified,82.8,No,Yes,Not-Applicable,High,Verify electronic signature
+STI-000240,Discrepancy flagged,49.9,Yes,Yes,Expired,Medium,Investigate discrepancy
+STI-000241,Other review required,86,Yes,No,Uploaded,Low,Manual compliance review
+STI-000242,Discrepancy flagged,83.6,Yes,Yes,Uploaded,Medium,Investigate discrepancy
+STI-000243,Other review required,11.7,Yes,No,Not-Applicable,Low,Manual compliance review
+STI-000244,Other review required,56.4,Yes,No,Not-Applicable,Low,Manual compliance review
+STI-000245,Signature not verified,9.9,No,No,Uploaded,High,Verify electronic signature
+STI-000246,Discrepancy flagged,18.6,Yes,Yes,Expired,Medium,Investigate discrepancy
+STI-000247,Signature not verified,78.3,No,No,Expired,High,Verify electronic signature
+STI-000248,Signature not verified,57,No,No,Pending-Encryption,High,Verify electronic signature
+STI-000249,Signature not verified,62.8,No,Yes,Uploaded,High,Verify electronic signature
+STI-000250,Signature not verified,2.1,No,No,Uploaded,High,Verify electronic signature
+STI-000251,Signature not verified,15.9,No,Yes,Not-Applicable,High,Verify electronic signature
+STI-000252,Signature not verified,79,No,No,Uploaded,High,Verify electronic signature
+STI-000253,Discrepancy flagged,68.9,Yes,Yes,Expired,Medium,Investigate discrepancy
+STI-000254,Other review required,88.7,Yes,No,Not-Applicable,Low,Manual compliance review
+STI-000255,Discrepancy flagged,42.2,Yes,Yes,Not-Applicable,Medium,Investigate discrepancy
+STI-000256,Signature not verified,1,No,Yes,Not-Applicable,High,Verify electronic signature
+STI-000257,Signature not verified,93.1,No,Yes,Uploaded,High,Verify electronic signature
+STI-000258,Signature not verified,32.4,No,Yes,Uploaded,High,Verify electronic signature
+STI-000259,Discrepancy flagged,35.1,Yes,Yes,Uploaded,Medium,Investigate discrepancy
+STI-000260,Discrepancy flagged,7.2,Yes,Yes,Uploaded,Medium,Investigate discrepancy
+STI-000261,Signature not verified,94.1,No,No,Not-Applicable,High,Verify electronic signature
+STI-000262,Signature not verified,51.9,No,Yes,Uploaded,High,Verify electronic signature
+STI-000263,Discrepancy flagged,50.8,Yes,Yes,Uploaded,Medium,Investigate discrepancy
+STI-000264,Archive issue,73.8,Yes,No,Expired,Medium,Correct archive status
+STI-000265,Signature not verified,10.2,No,No,Missing,High,Verify electronic signature
+STI-000266,Signature not verified,59.3,No,No,Expired,High,Verify electronic signature
+STI-000267,Discrepancy flagged,34,Yes,Yes,Uploaded,Medium,Investigate discrepancy
+STI-000268,Discrepancy flagged,31.2,Yes,Yes,Expired,Medium,Investigate discrepancy
+STI-000269,Archive issue,66.1,Yes,No,Expired,Medium,Correct archive status
+STI-000270,Other review required,92.3,Yes,No,Pending-Encryption,Low,Manual compliance review
+STI-000271,Discrepancy flagged,50.7,Yes,Yes,Expired,Medium,Investigate discrepancy
+STI-000272,Signature not verified,82.2,No,No,Missing,High,Verify electronic signature
+STI-000273,Archive issue,16,Yes,No,Expired,Medium,Correct archive status
+STI-000274,Discrepancy flagged,89.3,Yes,Yes,Linked,Medium,Investigate discrepancy
+STI-000275,Discrepancy flagged,69.4,Yes,Yes,Expired,Medium,Investigate discrepancy
+STI-000276,Discrepancy flagged,33.6,Yes,Yes,Uploaded,Medium,Investigate discrepancy
+STI-000277,Signature not verified,2.5,No,No,Not-Applicable,High,Verify electronic signature
+STI-000278,Signature not verified,1.6,No,Yes,Uploaded,High,Verify electronic signature
+STI-000279,Discrepancy flagged,61.4,Yes,Yes,Linked,Medium,Investigate discrepancy
+STI-000280,Other review required,98.8,Yes,No,Linked,Low,Manual compliance review
+STI-000281,Signature not verified,71.6,No,No,Uploaded,High,Verify electronic signature
+STI-000282,Signature not verified,79.5,No,No,Missing,High,Verify electronic signature
+STI-000283,Signature not verified,99.4,No,No,Expired,High,Verify electronic signature
+STI-000284,Other review required,70.6,Yes,No,Uploaded,Low,Manual compliance review
+STI-000285,Signature not verified,29.2,No,Yes,Linked,High,Verify electronic signature
+STI-000286,Discrepancy flagged,2.2,Yes,Yes,Not-Applicable,Medium,Investigate discrepancy
+STI-000287,Archive issue,57.5,Yes,No,Missing,High,Correct archive status
+STI-000288,Signature not verified,71.4,No,No,Not-Applicable,High,Verify electronic signature
+STI-000289,Signature not verified,5.7,No,Yes,Uploaded,High,Verify electronic signature
+STI-000290,Signature not verified,21.6,No,Yes,Uploaded,High,Verify electronic signature
+STI-000291,Discrepancy flagged,99.2,Yes,Yes,Uploaded,Medium,Investigate discrepancy
+STI-000292,Signature not verified,88.9,No,No,Not-Applicable,High,Verify electronic signature
+STI-000293,Other review required,18.6,Yes,No,Uploaded,Low,Manual compliance review
+STI-000294,Discrepancy flagged,12,Yes,Yes,Not-Applicable,Medium,Investigate discrepancy
+STI-000295,Other review required,78.4,Yes,No,Uploaded,Low,Manual compliance review
+STI-000296,Archive issue,60,Yes,No,Expired,Medium,Correct archive status
+STI-000297,Signature not verified,4,No,Yes,Uploaded,High,Verify electronic signature
+STI-000298,Other review required,42.3,Yes,No,Not-Applicable,Low,Manual compliance review
+STI-000299,Discrepancy flagged,63.1,Yes,Yes,Expired,Medium,Investigate discrepancy
+STI-000300,Discrepancy flagged,58.2,Yes,Yes,Uploaded,Medium,Investigate discrepancy
+STI-000301,Signature not verified,79.8,No,No,Missing,High,Verify electronic signature
+STI-000302,Discrepancy flagged,7.8,Yes,Yes,Not-Applicable,Medium,Investigate discrepancy
+STI-000303,Signature not verified,77.9,No,No,Not-Applicable,High,Verify electronic signature
+STI-000304,Discrepancy flagged,99.1,Yes,Yes,Not-Applicable,Medium,Investigate discrepancy
+STI-000305,Signature not verified,26,No,No,Missing,High,Verify electronic signature
+STI-000306,Discrepancy flagged,89,Yes,Yes,Uploaded,Medium,Investigate discrepancy
+STI-000307,Signature not verified,26.4,No,No,Not-Applicable,High,Verify electronic signature
+STI-000308,Signature not verified,61.1,No,No,Not-Applicable,High,Verify electronic signature
+STI-000309,Signature not verified,96.7,No,No,Not-Applicable,High,Verify electronic signature
+STI-000310,Archive issue,12.9,Yes,No,Missing,High,Correct archive status
+STI-000311,Signature not verified,68.2,No,Yes,Uploaded,High,Verify electronic signature
+STI-000312,Discrepancy flagged,97.5,Yes,Yes,Uploaded,Medium,Investigate discrepancy
+STI-000313,Signature not verified,27.2,No,No,Expired,High,Verify electronic signature
+STI-000314,Signature not verified,70.6,No,No,Pending-Encryption,High,Verify electronic signature
+STI-000315,Signature not verified,79,No,Yes,Not-Applicable,High,Verify electronic signature
+STI-000316,Other review required,24.9,Yes,No,Uploaded,Low,Manual compliance review
+STI-000317,Signature not verified,94.9,No,No,Uploaded,High,Verify electronic signature
+STI-000318,Signature not verified,37.5,No,Yes,Linked,High,Verify electronic signature
+STI-000319,Discrepancy flagged,32.5,Yes,Yes,Not-Applicable,Medium,Investigate discrepancy
+STI-000320,Other review required,45.8,Yes,No,Not-Applicable,Low,Manual compliance review
+STI-000321,Discrepancy flagged,86.4,Yes,Yes,Expired,Medium,Investigate discrepancy
+STI-000322,Other review required,17.6,Yes,No,Uploaded,Low,Manual compliance review
+STI-000323,Signature not verified,49.7,No,No,Uploaded,High,Verify electronic signature
+STI-000324,Discrepancy flagged,58,Yes,Yes,Not-Applicable,Medium,Investigate discrepancy
+STI-000325,Other review required,9.8,Yes,No,Not-Applicable,Low,Manual compliance review
+STI-000326,Signature not verified,7.3,No,Yes,Not-Applicable,High,Verify electronic signature
+STI-000327,Other review required,28.5,Yes,No,Uploaded,Low,Manual compliance review
+STI-000328,Discrepancy flagged,19.2,Yes,Yes,Not-Applicable,Medium,Investigate discrepancy
+STI-000329,Signature not verified,37.1,No,Yes,Missing,High,Verify electronic signature
+STI-000330,Discrepancy flagged,72.9,Yes,Yes,Not-Applicable,Medium,Investigate discrepancy
+STI-000331,Other review required,51.3,Yes,No,Uploaded,Low,Manual compliance review
+STI-000332,Signature not verified,62.6,No,No,Uploaded,High,Verify electronic signature
+STI-000333,Signature not verified,21.6,No,No,Missing,High,Verify electronic signature
+STI-000334,Signature not verified,20.6,No,Yes,Not-Applicable,High,Verify electronic signature
+STI-000335,Signature not verified,66.6,No,No,Expired,High,Verify electronic signature
+STI-000336,Other review required,7.1,Yes,No,Uploaded,Low,Manual compliance review
+STI-000337,Signature not verified,25.1,No,No,Linked,High,Verify electronic signature
+STI-000338,Discrepancy flagged,57.2,Yes,Yes,Not-Applicable,Medium,Investigate discrepancy
+STI-000339,Signature not verified,66,No,No,Expired,High,Verify electronic signature
+STI-000340,Signature not verified,62.4,No,Yes,Expired,High,Verify electronic signature
+STI-000341,Other review required,79.4,Yes,No,Uploaded,Low,Manual compliance review
+STI-000342,Other review required,38.4,Yes,No,Uploaded,Low,Manual compliance review
+STI-000343,Other review required,62,Yes,No,Not-Applicable,Low,Manual compliance review
+STI-000344,Discrepancy flagged,68.5,Yes,Yes,Uploaded,Medium,Investigate discrepancy
+STI-000345,Signature not verified,73.5,No,Yes,Pending-Encryption,High,Verify electronic signature
+STI-000346,Discrepancy flagged,92.7,Yes,Yes,Uploaded,Medium,Investigate discrepancy
+STI-000347,Other review required,49.1,Yes,No,Uploaded,Low,Manual compliance review
+STI-000348,Signature not verified,19.6,No,No,Uploaded,High,Verify electronic signature
+STI-000349,Other review required,8,Yes,No,Not-Applicable,Low,Manual compliance review
+STI-000350,Signature not verified,21.1,No,Yes,Not-Applicable,High,Verify electronic signature
+STI-000351,Signature not verified,46.4,No,No,Uploaded,High,Verify electronic signature
+STI-000352,Signature not verified,15.2,No,No,Not-Applicable,High,Verify electronic signature
+STI-000353,Other review required,3.8,Yes,No,Not-Applicable,Low,Manual compliance review
+STI-000354,Signature not verified,26.7,No,No,Uploaded,High,Verify electronic signature
+STI-000355,Other review required,14.6,Yes,No,Not-Applicable,Low,Manual compliance review
+STI-000356,Archive issue,99.7,Yes,No,Expired,Medium,Correct archive status
+STI-000357,Incomplete documentation,0.8,Yes,Yes,Expired,Medium,Request missing documents
+STI-000358,Signature not verified,63.3,No,No,Not-Applicable,High,Verify electronic signature
+STI-000359,Discrepancy flagged,9.1,Yes,Yes,Not-Applicable,Medium,Investigate discrepancy
+STI-000360,Other review required,88.8,Yes,No,Uploaded,Low,Manual compliance review
+STI-000361,Signature not verified,90.3,No,Yes,Linked,High,Verify electronic signature
+STI-000362,Discrepancy flagged,20.2,Yes,Yes,Not-Applicable,Medium,Investigate discrepancy
+STI-000363,Signature not verified,80.9,No,Yes,Expired,High,Verify electronic signature
+STI-000364,Other review required,88.6,Yes,No,Linked,Low,Manual compliance review
+STI-000365,Archive issue,93.6,Yes,No,Expired,Medium,Correct archive status
+STI-000366,Other review required,53.4,Yes,No,Linked,Low,Manual compliance review
+STI-000367,Other review required,37.2,Yes,No,Not-Applicable,Low,Manual compliance review
+STI-000368,Signature not verified,74,No,Yes,Uploaded,High,Verify electronic signature
+STI-000369,Signature not verified,61.3,No,No,Not-Applicable,High,Verify electronic signature
+STI-000370,Signature not verified,54,No,Yes,Uploaded,High,Verify electronic signature
+STI-000371,Signature not verified,44.6,No,Yes,Uploaded,High,Verify electronic signature
+STI-000372,Signature not verified,16.8,No,Yes,Not-Applicable,High,Verify electronic signature
+STI-000373,Signature not verified,87,No,Yes,Not-Applicable,High,Verify electronic signature
+STI-000374,Signature not verified,96.7,No,No,Not-Applicable,High,Verify electronic signature
+STI-000375,Signature not verified,14.6,No,Yes,Missing,High,Verify electronic signature
+STI-000376,Discrepancy flagged,68.9,Yes,Yes,Not-Applicable,Medium,Investigate discrepancy
+STI-000377,Archive issue,53.6,Yes,No,Missing,High,Correct archive status
+STI-000378,Signature not verified,24.7,No,Yes,Not-Applicable,High,Verify electronic signature
+STI-000379,Other review required,88.9,Yes,No,Not-Applicable,Low,Manual compliance review
+STI-000380,Discrepancy flagged,36.9,Yes,Yes,Missing,High,Investigate discrepancy
+STI-000381,Signature not verified,43.5,No,No,Not-Applicable,High,Verify electronic signature
+STI-000382,Signature not verified,2.9,No,Yes,Not-Applicable,High,Verify electronic signature
+STI-000383,Discrepancy flagged,66.5,Yes,Yes,Uploaded,Medium,Investigate discrepancy
+STI-000384,Signature not verified,82.3,No,Yes,Uploaded,High,Verify electronic signature
+STI-000385,Signature not verified,47.4,No,No,Not-Applicable,High,Verify electronic signature
+STI-000386,Other review required,64.9,Yes,No,Pending-Encryption,Low,Manual compliance review
+STI-000387,Signature not verified,33.7,No,No,Uploaded,High,Verify electronic signature
+STI-000388,Discrepancy flagged,77.6,Yes,Yes,Not-Applicable,Medium,Investigate discrepancy
+STI-000389,Signature not verified,94.2,No,Yes,Uploaded,High,Verify electronic signature
+STI-000390,Signature not verified,73.8,No,No,Expired,High,Verify electronic signature
+STI-000391,Other review required,5,Yes,No,Pending-Encryption,Low,Manual compliance review
+STI-000392,Other review required,26.2,Yes,No,Not-Applicable,Low,Manual compliance review
+STI-000393,Discrepancy flagged,2.3,Yes,Yes,Missing,High,Investigate discrepancy
+STI-000394,Signature not verified,74.2,No,No,Expired,High,Verify electronic signature
+STI-000395,Signature not verified,6.5,No,Yes,Expired,High,Verify electronic signature
+STI-000396,Signature not verified,12,No,Yes,Uploaded,High,Verify electronic signature
+STI-000397,Archive issue,96.3,Yes,No,Expired,Medium,Correct archive status
+STI-000398,Signature not verified,27.8,No,Yes,Uploaded,High,Verify electronic signature
+STI-000399,Other review required,19.9,Yes,No,Not-Applicable,Low,Manual compliance review
+STI-000400,Other review required,49.4,Yes,No,Not-Applicable,Low,Manual compliance review
+STI-000401,Incomplete documentation,0.6,Yes,No,Expired,High,Request missing documents
+STI-000402,Signature not verified,29,No,No,Uploaded,High,Verify electronic signature
+STI-000403,Signature not verified,82.7,No,No,Pending-Encryption,High,Verify electronic signature
+STI-000404,Discrepancy flagged,64.9,Yes,Yes,Pending-Encryption,Medium,Investigate discrepancy
+STI-000405,Discrepancy flagged,2.8,Yes,Yes,Not-Applicable,Medium,Investigate discrepancy
+STI-000406,Archive issue,20.9,Yes,No,Expired,Medium,Correct archive status
+STI-000407,Discrepancy flagged,98,Yes,Yes,Not-Applicable,Medium,Investigate discrepancy
+STI-000408,Signature not verified,12.4,No,Yes,Uploaded,High,Verify electronic signature
+STI-000409,Signature not verified,66.8,No,Yes,Uploaded,High,Verify electronic signature
+STI-000410,Signature not verified,80.8,No,Yes,Not-Applicable,High,Verify electronic signature
+STI-000411,Discrepancy flagged,7.7,Yes,Yes,Missing,High,Investigate discrepancy
+STI-000412,Discrepancy flagged,27.4,Yes,Yes,Not-Applicable,Medium,Investigate discrepancy
+STI-000413,Other review required,58.3,Yes,No,Not-Applicable,Low,Manual compliance review
+STI-000414,Discrepancy flagged,27.4,Yes,Yes,Expired,Medium,Investigate discrepancy
+STI-000415,Signature not verified,55.5,No,No,Uploaded,High,Verify electronic signature
+STI-000416,Other review required,90.1,Yes,No,Uploaded,Low,Manual compliance review
+STI-000417,Signature not verified,25.9,No,No,Not-Applicable,High,Verify electronic signature
+STI-000418,Signature not verified,42,No,Yes,Pending-Encryption,High,Verify electronic signature
+STI-000419,Signature not verified,42.9,No,Yes,Uploaded,High,Verify electronic signature
+STI-000420,Discrepancy flagged,30.2,Yes,Yes,Not-Applicable,Medium,Investigate discrepancy
+STI-000421,Discrepancy flagged,75.3,Yes,Yes,Not-Applicable,Medium,Investigate discrepancy
+STI-000422,Signature not verified,43.7,No,No,Uploaded,High,Verify electronic signature
+STI-000423,Signature not verified,63.5,No,No,Pending-Encryption,High,Verify electronic signature
+STI-000424,Signature not verified,75,No,Yes,Not-Applicable,High,Verify electronic signature
+STI-000425,Signature not verified,26.7,No,Yes,Linked,High,Verify electronic signature
+STI-000426,Other review required,75.2,Yes,No,Uploaded,Low,Manual compliance review
+STI-000427,Other review required,83.1,Yes,No,Uploaded,Low,Manual compliance review
+STI-000428,Discrepancy flagged,62.4,Yes,Yes,Not-Applicable,Medium,Investigate discrepancy
+STI-000429,Other review required,24.3,Yes,No,Uploaded,Low,Manual compliance review
+STI-000430,Signature not verified,72.4,No,No,Not-Applicable,High,Verify electronic signature
+STI-000431,Archive issue,98,Yes,No,Missing,High,Correct archive status
+STI-000432,Discrepancy flagged,76.1,Yes,Yes,Uploaded,Medium,Investigate discrepancy
+STI-000433,Other review required,33.7,Yes,No,Linked,Low,Manual compliance review
+STI-000434,Discrepancy flagged,14.8,Yes,Yes,Not-Applicable,Medium,Investigate discrepancy
+STI-000435,Signature not verified,95.3,No,No,Uploaded,High,Verify electronic signature
+STI-000436,Archive issue,49.1,Yes,No,Expired,Medium,Correct archive status
+STI-000437,Signature not verified,75.3,No,Yes,Not-Applicable,High,Verify electronic signature
+STI-000438,Discrepancy flagged,29.3,Yes,Yes,Not-Applicable,Medium,Investigate discrepancy
+STI-000439,Signature not verified,58.6,No,Yes,Not-Applicable,High,Verify electronic signature
+STI-000440,Discrepancy flagged,16.1,Yes,Yes,Uploaded,Medium,Investigate discrepancy
+STI-000441,Signature not verified,60,No,No,Uploaded,High,Verify electronic signature
+STI-000442,Signature not verified,63.5,No,Yes,Linked,High,Verify electronic signature
+STI-000443,Discrepancy flagged,50.3,Yes,Yes,Pending-Encryption,Medium,Investigate discrepancy
+STI-000444,Other review required,4.5,Yes,No,Not-Applicable,Low,Manual compliance review
+STI-000445,Archive issue,99.8,Yes,No,Expired,Medium,Correct archive status
+STI-000446,Signature not verified,28.1,No,Yes,Uploaded,High,Verify electronic signature
+STI-000447,Other review required,74.5,Yes,No,Not-Applicable,Low,Manual compliance review
+STI-000448,Signature not verified,62.4,No,No,Not-Applicable,High,Verify electronic signature
+STI-000449,Other review required,39.3,Yes,No,Linked,Low,Manual compliance review
+STI-000450,Signature not verified,23.5,No,No,Missing,High,Verify electronic signature
+STI-000451,Other review required,35.3,Yes,No,Not-Applicable,Low,Manual compliance review
+STI-000452,Discrepancy flagged,17.1,Yes,Yes,Uploaded,Medium,Investigate discrepancy
+STI-000453,Incomplete documentation,0.3,No,No,Expired,High,Request missing documents
+STI-000454,Signature not verified,10.6,No,Yes,Pending-Encryption,High,Verify electronic signature
+STI-000455,Signature not verified,6.8,No,Yes,Linked,High,Verify electronic signature
+STI-000456,Signature not verified,22.8,No,No,Uploaded,High,Verify electronic signature
+STI-000457,Signature not verified,86.5,No,No,Missing,High,Verify electronic signature
+STI-000458,Signature not verified,7.2,No,Yes,Expired,High,Verify electronic signature
+STI-000459,Discrepancy flagged,63.7,Yes,Yes,Linked,Medium,Investigate discrepancy
+STI-000460,Other review required,54.3,Yes,No,Uploaded,Low,Manual compliance review
+STI-000461,Signature not verified,53.4,No,No,Pending-Encryption,High,Verify electronic signature
+STI-000462,Signature not verified,76.2,No,No,Linked,High,Verify electronic signature
+STI-000463,Signature not verified,60.7,No,Yes,Not-Applicable,High,Verify electronic signature
+STI-000464,Signature not verified,28.6,No,No,Not-Applicable,High,Verify electronic signature
+STI-000465,Other review required,31.2,Yes,No,Uploaded,Low,Manual compliance review
+STI-000466,Discrepancy flagged,5.6,Yes,Yes,Not-Applicable,Medium,Investigate discrepancy
+STI-000467,Signature not verified,45,No,Yes,Linked,High,Verify electronic signature
+STI-000468,Signature not verified,73.8,No,Yes,Expired,High,Verify electronic signature
+STI-000469,Signature not verified,91.3,No,Yes,Missing,High,Verify electronic signature
+STI-000470,Discrepancy flagged,69.5,Yes,Yes,Not-Applicable,Medium,Investigate discrepancy
+STI-000471,Discrepancy flagged,91.4,Yes,Yes,Expired,Medium,Investigate discrepancy
+STI-000472,Discrepancy flagged,88.9,Yes,Yes,Uploaded,Medium,Investigate discrepancy
+STI-000473,Discrepancy flagged,18.9,Yes,Yes,Missing,High,Investigate discrepancy
+STI-000474,Discrepancy flagged,83.5,Yes,Yes,Uploaded,Medium,Investigate discrepancy
+STI-000475,Signature not verified,37.5,No,No,Expired,High,Verify electronic signature
+STI-000476,Signature not verified,7.6,No,No,Uploaded,High,Verify electronic signature
+STI-000477,Signature not verified,59.8,No,Yes,Expired,High,Verify electronic signature
+STI-000478,Other review required,61.8,Yes,No,Not-Applicable,Low,Manual compliance review
+STI-000479,Signature not verified,50.7,No,Yes,Linked,High,Verify electronic signature
+STI-000480,Discrepancy flagged,28.5,Yes,Yes,Not-Applicable,Medium,Investigate discrepancy
+STI-000481,Signature not verified,99.8,No,No,Uploaded,High,Verify electronic signature
+STI-000482,Signature not verified,92.8,No,No,Linked,High,Verify electronic signature
+STI-000483,Other review required,83.9,Yes,No,Not-Applicable,Low,Manual compliance review
+STI-000484,Signature not verified,77.9,No,No,Uploaded,High,Verify electronic signature
+STI-000485,Archive issue,34.7,Yes,No,Missing,High,Correct archive status
+STI-000486,Signature not verified,70.9,No,Yes,Missing,High,Verify electronic signature
+STI-000487,Signature not verified,65.1,No,Yes,Linked,High,Verify electronic signature
+STI-000488,Discrepancy flagged,27.9,Yes,Yes,Uploaded,Medium,Investigate discrepancy
+STI-000489,Signature not verified,59.6,No,Yes,Pending-Encryption,High,Verify electronic signature
+STI-000490,Signature not verified,22.4,No,Yes,Expired,High,Verify electronic signature
+STI-000491,Discrepancy flagged,55.4,Yes,Yes,Not-Applicable,Medium,Investigate discrepancy
+STI-000492,Signature not verified,7.6,No,No,Linked,High,Verify electronic signature
+STI-000493,Signature not verified,89.8,No,Yes,Pending-Encryption,High,Verify electronic signature
+STI-000494,Other review required,49.8,Yes,No,Not-Applicable,Low,Manual compliance review
+STI-000495,Other review required,59,Yes,No,Not-Applicable,Low,Manual compliance review
+STI-000496,Signature not verified,30.2,No,Yes,Expired,High,Verify electronic signature
+STI-000497,Signature not verified,25.6,No,Yes,Linked,High,Verify electronic signature
+STI-000498,Other review required,84.7,Yes,No,Uploaded,Low,Manual compliance review
+STI-000499,Discrepancy flagged,27.9,Yes,Yes,Uploaded,Medium,Investigate discrepancy
+STI-000500,Discrepancy flagged,74.1,Yes,Yes,Missing,High,Investigate discrepancy
+STI-000501,Other review required,80.2,Yes,No,Not-Applicable,Low,Manual compliance review
+STI-000502,Signature not verified,76.2,No,No,Expired,High,Verify electronic signature
+STI-000503,Other review required,43.6,Yes,No,Uploaded,Low,Manual compliance review
+STI-000504,Signature not verified,27.4,No,No,Not-Applicable,High,Verify electronic signature
+STI-000505,Other review required,40.9,Yes,No,Uploaded,Low,Manual compliance review
+STI-000506,Archive issue,11.4,Yes,No,Missing,High,Correct archive status
+STI-000507,Signature not verified,68.9,No,Yes,Uploaded,High,Verify electronic signature
+STI-000508,Signature not verified,98.8,No,Yes,Expired,High,Verify electronic signature
+STI-000509,Discrepancy flagged,61.5,Yes,Yes,Expired,Medium,Investigate discrepancy
+STI-000510,Discrepancy flagged,73.2,Yes,Yes,Missing,High,Investigate discrepancy
+STI-000511,Other review required,13.2,Yes,No,Linked,Low,Manual compliance review
+STI-000512,Signature not verified,82.8,No,Yes,Expired,High,Verify electronic signature
+STI-000513,Signature not verified,21.8,No,No,Not-Applicable,High,Verify electronic signature
+STI-000514,Signature not verified,96.1,No,No,Expired,High,Verify electronic signature
+STI-000515,Signature not verified,30.3,No,No,Uploaded,High,Verify electronic signature
+STI-000516,Discrepancy flagged,90.3,Yes,Yes,Uploaded,Medium,Investigate discrepancy
+STI-000517,Signature not verified,69.2,No,Yes,Not-Applicable,High,Verify electronic signature
+STI-000518,Signature not verified,34.4,No,No,Not-Applicable,High,Verify electronic signature
+STI-000519,Signature not verified,80.8,No,No,Expired,High,Verify electronic signature
+STI-000520,Signature not verified,3.4,No,Yes,Uploaded,High,Verify electronic signature
+STI-000521,Signature not verified,69.3,No,Yes,Uploaded,High,Verify electronic signature
+STI-000522,Archive issue,23.4,Yes,No,Missing,High,Correct archive status
+STI-000523,Discrepancy flagged,51.5,Yes,Yes,Uploaded,Medium,Investigate discrepancy
+STI-000524,Signature not verified,70.5,No,No,Uploaded,High,Verify electronic signature
+STI-000525,Signature not verified,44.9,No,Yes,Uploaded,High,Verify electronic signature
+STI-000526,Discrepancy flagged,93.7,Yes,Yes,Expired,Medium,Investigate discrepancy
+STI-000527,Signature not verified,10.3,No,Yes,Linked,High,Verify electronic signature
+STI-000528,Discrepancy flagged,33.1,Yes,Yes,Uploaded,Medium,Investigate discrepancy
+STI-000529,Signature not verified,66.7,No,Yes,Expired,High,Verify electronic signature
+STI-000530,Discrepancy flagged,63.4,Yes,Yes,Not-Applicable,Medium,Investigate discrepancy
+STI-000531,Other review required,74.3,Yes,No,Not-Applicable,Low,Manual compliance review
+STI-000532,Signature not verified,90.5,No,No,Not-Applicable,High,Verify electronic signature
+STI-000533,Other review required,42.3,Yes,No,Not-Applicable,Low,Manual compliance review
+STI-000534,Signature not verified,8.5,No,No,Uploaded,High,Verify electronic signature
+STI-000535,Other review required,12.7,Yes,No,Uploaded,Low,Manual compliance review
+STI-000536,Signature not verified,21.6,No,Yes,Missing,High,Verify electronic signature
+STI-000537,Signature not verified,83.6,No,Yes,Uploaded,High,Verify electronic signature
+STI-000538,Signature not verified,74.6,No,Yes,Not-Applicable,High,Verify electronic signature
+STI-000539,Incomplete documentation,0.1,Yes,No,Not-Applicable,High,Request missing documents
+STI-000540,Signature not verified,48.9,No,Yes,Uploaded,High,Verify electronic signature
+STI-000541,Other review required,81.7,Yes,No,Linked,Low,Manual compliance review
+STI-000542,Signature not verified,35.9,No,Yes,Missing,High,Verify electronic signature
+STI-000543,Signature not verified,43.8,No,No,Uploaded,High,Verify electronic signature
+STI-000544,Discrepancy flagged,88.4,Yes,Yes,Expired,Medium,Investigate discrepancy
+STI-000545,Signature not verified,50.5,No,No,Linked,High,Verify electronic signature
+STI-000546,Archive issue,57.8,Yes,No,Expired,Medium,Correct archive status
+STI-000547,Discrepancy flagged,12.3,Yes,Yes,Expired,Medium,Investigate discrepancy
+STI-000548,Other review required,97.8,Yes,No,Not-Applicable,Low,Manual compliance review
+STI-000549,Signature not verified,90.1,No,No,Not-Applicable,High,Verify electronic signature
+STI-000550,Other review required,45.4,Yes,No,Not-Applicable,Low,Manual compliance review
+STI-000551,Signature not verified,94.2,No,No,Expired,High,Verify electronic signature
+STI-000552,Signature not verified,73.2,No,No,Not-Applicable,High,Verify electronic signature
+STI-000553,Archive issue,82.6,Yes,No,Expired,Medium,Correct archive status
+STI-000554,Discrepancy flagged,22.7,Yes,Yes,Not-Applicable,Medium,Investigate discrepancy
+STI-000555,Signature not verified,99.9,No,Yes,Not-Applicable,High,Verify electronic signature
+STI-000556,Signature not verified,20.4,No,Yes,Linked,High,Verify electronic signature
+STI-000557,Discrepancy flagged,36.7,Yes,Yes,Not-Applicable,Medium,Investigate discrepancy
+STI-000558,Signature not verified,95.2,No,No,Missing,High,Verify electronic signature
+STI-000559,Signature not verified,13,No,No,Uploaded,High,Verify electronic signature
+STI-000560,Other review required,41.5,Yes,No,Linked,Low,Manual compliance review
+STI-000561,Other review required,40.9,Yes,No,Not-Applicable,Low,Manual compliance review
+STI-000562,Discrepancy flagged,13.6,Yes,Yes,Not-Applicable,Medium,Investigate discrepancy
+STI-000563,Archive issue,9.3,Yes,No,Expired,Medium,Correct archive status
+STI-000564,Other review required,80.6,Yes,No,Linked,Low,Manual compliance review
+STI-000565,Discrepancy flagged,56.8,Yes,Yes,Expired,Medium,Investigate discrepancy
+STI-000566,Signature not verified,44.6,No,Yes,Linked,High,Verify electronic signature
+STI-000567,Signature not verified,79.8,No,No,Uploaded,High,Verify electronic signature
+STI-000568,Archive issue,19.8,Yes,No,Expired,Medium,Correct archive status
+STI-000569,Signature not verified,69.1,No,No,Linked,High,Verify electronic signature
+STI-000570,Signature not verified,59.6,No,Yes,Uploaded,High,Verify electronic signature
+STI-000571,Signature not verified,39.4,No,No,Not-Applicable,High,Verify electronic signature
+STI-000572,Discrepancy flagged,92.6,Yes,Yes,Uploaded,Medium,Investigate discrepancy
+STI-000573,Signature not verified,53.5,No,Yes,Uploaded,High,Verify electronic signature
+STI-000574,Discrepancy flagged,50.2,Yes,Yes,Expired,Medium,Investigate discrepancy
+STI-000575,Other review required,12.7,Yes,No,Not-Applicable,Low,Manual compliance review
+STI-000576,Signature not verified,63.4,No,No,Missing,High,Verify electronic signature
+STI-000577,Signature not verified,40.6,No,No,Uploaded,High,Verify electronic signature
+STI-000578,Other review required,66.5,Yes,No,Not-Applicable,Low,Manual compliance review
+STI-000579,Discrepancy flagged,16.8,Yes,Yes,Expired,Medium,Investigate discrepancy
+STI-000580,Signature not verified,96.7,No,No,Uploaded,High,Verify electronic signature
+STI-000581,Other review required,38.8,Yes,No,Not-Applicable,Low,Manual compliance review
+STI-000582,Other review required,36.5,Yes,No,Uploaded,Low,Manual compliance review
+STI-000583,Discrepancy flagged,57.8,Yes,Yes,Not-Applicable,Medium,Investigate discrepancy
+STI-000584,Signature not verified,19.4,No,No,Not-Applicable,High,Verify electronic signature
+STI-000585,Signature not verified,6.6,No,No,Expired,High,Verify electronic signature
+STI-000586,Signature not verified,13.3,No,Yes,Not-Applicable,High,Verify electronic signature
+STI-000587,Discrepancy flagged,28.5,Yes,Yes,Not-Applicable,Medium,Investigate discrepancy
+STI-000588,Signature not verified,2.3,No,Yes,Uploaded,High,Verify electronic signature
+STI-000589,Archive issue,33.5,Yes,No,Missing,High,Correct archive status
+STI-000590,Signature not verified,61.4,No,Yes,Not-Applicable,High,Verify electronic signature
+STI-000591,Signature not verified,77.7,No,No,Not-Applicable,High,Verify electronic signature
+STI-000592,Signature not verified,83.8,No,Yes,Pending-Encryption,High,Verify electronic signature
+STI-000593,Signature not verified,31.2,No,No,Uploaded,High,Verify electronic signature
+STI-000594,Signature not verified,86.1,No,No,Not-Applicable,High,Verify electronic signature
+STI-000595,Signature not verified,90.9,No,No,Uploaded,High,Verify electronic signature
+STI-000596,Discrepancy flagged,61,Yes,Yes,Uploaded,Medium,Investigate discrepancy
+STI-000597,Discrepancy flagged,58.8,Yes,Yes,Linked,Medium,Investigate discrepancy
+STI-000598,Signature not verified,80.3,No,No,Linked,High,Verify electronic signature
+STI-000599,Discrepancy flagged,5.2,Yes,Yes,Uploaded,Medium,Investigate discrepancy
+STI-000600,Signature not verified,82.3,No,No,Not-Applicable,High,Verify electronic signature
+STI-000601,Signature not verified,6.2,No,Yes,Linked,High,Verify electronic signature
+STI-000602,Discrepancy flagged,19.8,Yes,Yes,Uploaded,Medium,Investigate discrepancy
+STI-000603,Signature not verified,58.7,No,No,Not-Applicable,High,Verify electronic signature
+STI-000604,Archive issue,1.5,Yes,No,Expired,Medium,Correct archive status
+STI-000605,Signature not verified,95.8,No,No,Linked,High,Verify electronic signature
+STI-000606,Signature not verified,59.7,No,Yes,Uploaded,High,Verify electronic signature
+STI-000607,Archive issue,19.6,Yes,No,Missing,High,Correct archive status
+STI-000608,Signature not verified,33.3,No,No,Missing,High,Verify electronic signature
+STI-000609,Discrepancy flagged,77,Yes,Yes,Uploaded,Medium,Investigate discrepancy
+STI-000610,Signature not verified,24.1,No,No,Uploaded,High,Verify electronic signature
+STI-000611,Discrepancy flagged,66.7,Yes,Yes,Expired,Medium,Investigate discrepancy
+STI-000612,Discrepancy flagged,75,Yes,Yes,Linked,Medium,Investigate discrepancy
+STI-000613,Signature not verified,86.8,No,No,Not-Applicable,High,Verify electronic signature
+STI-000614,Signature not verified,79.6,No,Yes,Missing,High,Verify electronic signature
+STI-000615,Archive issue,3.5,Yes,No,Expired,Medium,Correct archive status
+STI-000616,Other review required,39.8,Yes,No,Not-Applicable,Low,Manual compliance review
+STI-000617,Signature not verified,69,No,Yes,Pending-Encryption,High,Verify electronic signature
+STI-000618,Signature not verified,6.3,No,No,Missing,High,Verify electronic signature
+STI-000619,Discrepancy flagged,74.3,Yes,Yes,Uploaded,Medium,Investigate discrepancy
+STI-000620,Signature not verified,23.3,No,Yes,Expired,High,Verify electronic signature
+STI-000621,Discrepancy flagged,96,Yes,Yes,Uploaded,Medium,Investigate discrepancy
+STI-000622,Signature not verified,6.7,No,No,Expired,High,Verify electronic signature
+STI-000623,Discrepancy flagged,67.6,Yes,Yes,Not-Applicable,Medium,Investigate discrepancy
+STI-000624,Signature not verified,4.5,No,No,Linked,High,Verify electronic signature
+STI-000625,Signature not verified,8.1,No,No,Missing,High,Verify electronic signature
+STI-000626,Signature not verified,47.9,No,Yes,Uploaded,High,Verify electronic signature
+STI-000627,Discrepancy flagged,32.5,Yes,Yes,Expired,Medium,Investigate discrepancy
+STI-000628,Signature not verified,12.1,No,No,Not-Applicable,High,Verify electronic signature
+STI-000629,Signature not verified,20.5,No,Yes,Uploaded,High,Verify electronic signature
+STI-000630,Other review required,69.3,Yes,No,Linked,Low,Manual compliance review
+STI-000631,Discrepancy flagged,3.1,Yes,Yes,Missing,High,Investigate discrepancy
+STI-000632,Discrepancy flagged,29.9,Yes,Yes,Expired,Medium,Investigate discrepancy
+STI-000633,Signature not verified,15.2,No,Yes,Not-Applicable,High,Verify electronic signature
+STI-000634,Signature not verified,43.7,No,No,Missing,High,Verify electronic signature
+STI-000635,Signature not verified,80.1,No,Yes,Not-Applicable,High,Verify electronic signature
+STI-000636,Discrepancy flagged,20.4,Yes,Yes,Missing,High,Investigate discrepancy
+STI-000637,Signature not verified,93.2,No,Yes,Not-Applicable,High,Verify electronic signature
+STI-000638,Archive issue,25.9,Yes,No,Expired,Medium,Correct archive status
+STI-000639,Signature not verified,85.2,No,Yes,Expired,High,Verify electronic signature
+STI-000640,Archive issue,62.4,Yes,No,Missing,High,Correct archive status
+STI-000641,Other review required,32.2,Yes,No,Uploaded,Low,Manual compliance review
+STI-000642,Signature not verified,31.2,No,Yes,Uploaded,High,Verify electronic signature
+STI-000643,Discrepancy flagged,83.8,Yes,Yes,Linked,Medium,Investigate discrepancy
+STI-000644,Discrepancy flagged,35.4,Yes,Yes,Not-Applicable,Medium,Investigate discrepancy
+STI-000645,Discrepancy flagged,56.5,Yes,Yes,Not-Applicable,Medium,Investigate discrepancy
+STI-000646,Incomplete documentation,0.3,Yes,No,Uploaded,High,Request missing documents
+STI-000647,Signature not verified,12.5,No,No,Expired,High,Verify electronic signature
+STI-000648,Signature not verified,6.5,No,Yes,Expired,High,Verify electronic signature
+STI-000649,Signature not verified,13.2,No,Yes,Uploaded,High,Verify electronic signature
+STI-000650,Other review required,34.4,Yes,No,Not-Applicable,Low,Manual compliance review
+STI-000651,Signature not verified,66.5,No,No,Expired,High,Verify electronic signature
+STI-000652,Signature not verified,3.3,No,Yes,Linked,High,Verify electronic signature
+STI-000653,Signature not verified,12.9,No,No,Uploaded,High,Verify electronic signature
+STI-000654,Signature not verified,29.2,No,Yes,Not-Applicable,High,Verify electronic signature
+STI-000655,Signature not verified,5.8,No,No,Not-Applicable,High,Verify electronic signature
+STI-000656,Signature not verified,26,No,Yes,Expired,High,Verify electronic signature
+STI-000657,Signature not verified,27.7,No,No,Uploaded,High,Verify electronic signature
+STI-000658,Discrepancy flagged,44.4,Yes,Yes,Not-Applicable,Medium,Investigate discrepancy
+STI-000659,Signature not verified,20.1,No,Yes,Uploaded,High,Verify electronic signature
+STI-000660,Signature not verified,26.3,No,Yes,Uploaded,High,Verify electronic signature
+STI-000661,Other review required,38.6,Yes,No,Not-Applicable,Low,Manual compliance review
+STI-000662,Signature not verified,24.1,No,Yes,Expired,High,Verify electronic signature
+STI-000663,Archive issue,96.8,Yes,No,Expired,Medium,Correct archive status
+STI-000664,Discrepancy flagged,15.1,Yes,Yes,Expired,Medium,Investigate discrepancy
+STI-000665,Signature not verified,21.1,No,Yes,Expired,High,Verify electronic signature
+STI-000666,Signature not verified,20.2,No,No,Linked,High,Verify electronic signature
+STI-000667,Signature not verified,38,No,Yes,Missing,High,Verify electronic signature
+STI-000668,Discrepancy flagged,34.5,Yes,Yes,Uploaded,Medium,Investigate discrepancy
+STI-000669,Discrepancy flagged,24.9,Yes,Yes,Pending-Encryption,Medium,Investigate discrepancy
+STI-000670,Other review required,52.6,Yes,No,Uploaded,Low,Manual compliance review
+STI-000671,Signature not verified,5.6,No,No,Pending-Encryption,High,Verify electronic signature
+STI-000672,Other review required,29.3,Yes,No,Not-Applicable,Low,Manual compliance review
+STI-000673,Discrepancy flagged,43.4,Yes,Yes,Uploaded,Medium,Investigate discrepancy
+STI-000674,Signature not verified,82,No,Yes,Not-Applicable,High,Verify electronic signature
+STI-000675,Other review required,58.8,Yes,No,Pending-Encryption,Low,Manual compliance review
+STI-000676,Signature not verified,24.1,No,No,Expired,High,Verify electronic signature
+STI-000677,Discrepancy flagged,73.7,Yes,Yes,Expired,Medium,Investigate discrepancy
+STI-000678,Signature not verified,89.5,No,No,Expired,High,Verify electronic signature
+STI-000679,Other review required,27.9,Yes,No,Not-Applicable,Low,Manual compliance review
+STI-000680,Discrepancy flagged,73.1,Yes,Yes,Not-Applicable,Medium,Investigate discrepancy
+STI-000681,Signature not verified,17.9,No,Yes,Pending-Encryption,High,Verify electronic signature
+STI-000682,Signature not verified,46.8,No,Yes,Uploaded,High,Verify electronic signature
+STI-000683,Other review required,31.7,Yes,No,Not-Applicable,Low,Manual compliance review
+STI-000684,Signature not verified,48.6,No,Yes,Uploaded,High,Verify electronic signature
+STI-000685,Discrepancy flagged,93.8,Yes,Yes,Not-Applicable,Medium,Investigate discrepancy
+STI-000686,Signature not verified,84,No,Yes,Expired,High,Verify electronic signature
+STI-000687,Discrepancy flagged,18.8,Yes,Yes,Expired,Medium,Investigate discrepancy
+STI-000688,Signature not verified,65.6,No,Yes,Expired,High,Verify electronic signature
+STI-000689,Discrepancy flagged,88.8,Yes,Yes,Linked,Medium,Investigate discrepancy
+STI-000690,Discrepancy flagged,89,Yes,Yes,Expired,Medium,Investigate discrepancy
+STI-000691,Signature not verified,9.5,No,Yes,Uploaded,High,Verify electronic signature
+STI-000692,Discrepancy flagged,52.1,Yes,Yes,Not-Applicable,Medium,Investigate discrepancy
+STI-000693,Signature not verified,75.9,No,No,Not-Applicable,High,Verify electronic signature
+STI-000694,Archive issue,74.4,Yes,No,Missing,High,Correct archive status
+STI-000695,Archive issue,96.5,Yes,No,Expired,Medium,Correct archive status
+STI-000696,Other review required,75.3,Yes,No,Uploaded,Low,Manual compliance review
+STI-000697,Signature not verified,84.8,No,Yes,Missing,High,Verify electronic signature
+STI-000698,Signature not verified,82.3,No,No,Uploaded,High,Verify electronic signature
+STI-000699,Signature not verified,11.2,No,Yes,Not-Applicable,High,Verify electronic signature
+STI-000700,Signature not verified,80.3,No,No,Uploaded,High,Verify electronic signature
+STI-000701,Signature not verified,49.4,No,No,Uploaded,High,Verify electronic signature
+STI-000702,Other review required,69.2,Yes,No,Pending-Encryption,Low,Manual compliance review
+STI-000703,Signature not verified,2.6,No,No,Missing,High,Verify electronic signature
+STI-000704,Signature not verified,99.1,No,No,Not-Applicable,High,Verify electronic signature
+STI-000705,Signature not verified,35.2,No,No,Not-Applicable,High,Verify electronic signature
+STI-000706,Other review required,76.9,Yes,No,Not-Applicable,Low,Manual compliance review
+STI-000707,Signature not verified,1.1,No,Yes,Expired,High,Verify electronic signature
+STI-000708,Signature not verified,29.9,No,Yes,Linked,High,Verify electronic signature
+STI-000709,Signature not verified,84.4,No,No,Uploaded,High,Verify electronic signature
+STI-000710,Signature not verified,45.2,No,Yes,Expired,High,Verify electronic signature
+STI-000711,Signature not verified,42.4,No,No,Uploaded,High,Verify electronic signature
+STI-000712,Signature not verified,67.4,No,Yes,Linked,High,Verify electronic signature
+STI-000713,Other review required,31.1,Yes,No,Linked,Low,Manual compliance review
+STI-000714,Signature not verified,84.9,No,Yes,Pending-Encryption,High,Verify electronic signature
+STI-000715,Signature not verified,76.8,No,No,Uploaded,High,Verify electronic signature
+STI-000716,Other review required,64.8,Yes,No,Uploaded,Low,Manual compliance review
+STI-000717,Signature not verified,69.3,No,No,Uploaded,High,Verify electronic signature
+STI-000718,Other review required,80.8,Yes,No,Not-Applicable,Low,Manual compliance review
+STI-000719,Other review required,44.9,Yes,No,Pending-Encryption,Low,Manual compliance review
+STI-000720,Signature not verified,19.9,No,No,Not-Applicable,High,Verify electronic signature
+STI-000721,Signature not verified,38.4,No,No,Not-Applicable,High,Verify electronic signature
+STI-000722,Signature not verified,73.1,No,No,Expired,High,Verify electronic signature
+STI-000723,Signature not verified,46.5,No,Yes,Uploaded,High,Verify electronic signature
+STI-000724,Signature not verified,17,No,Yes,Uploaded,High,Verify electronic signature
+STI-000725,Signature not verified,8,No,Yes,Uploaded,High,Verify electronic signature
+STI-000726,Signature not verified,13.9,No,No,Uploaded,High,Verify electronic signature
+STI-000727,Signature not verified,10.3,No,No,Not-Applicable,High,Verify electronic signature
+STI-000728,Signature not verified,15.8,No,Yes,Not-Applicable,High,Verify electronic signature
+STI-000729,Other review required,68.6,Yes,No,Pending-Encryption,Low,Manual compliance review
+STI-000730,Signature not verified,91.4,No,Yes,Uploaded,High,Verify electronic signature
+STI-000731,Signature not verified,44.7,No,Yes,Uploaded,High,Verify electronic signature
+STI-000732,Other review required,61.7,Yes,No,Not-Applicable,Low,Manual compliance review
+STI-000733,Signature not verified,16.3,No,Yes,Uploaded,High,Verify electronic signature
+STI-000734,Discrepancy flagged,7.4,Yes,Yes,Uploaded,Medium,Investigate discrepancy
+STI-000735,Discrepancy flagged,32.9,Yes,Yes,Not-Applicable,Medium,Investigate discrepancy
+STI-000736,Discrepancy flagged,37.3,Yes,Yes,Missing,High,Investigate discrepancy
+STI-000737,Signature not verified,86.1,No,Yes,Not-Applicable,High,Verify electronic signature
+STI-000738,Signature not verified,68.5,No,No,Missing,High,Verify electronic signature
+STI-000739,Discrepancy flagged,71.2,Yes,Yes,Not-Applicable,Medium,Investigate discrepancy
+STI-000740,Discrepancy flagged,67.4,Yes,Yes,Uploaded,Medium,Investigate discrepancy
+STI-000741,Other review required,76.3,Yes,No,Not-Applicable,Low,Manual compliance review
+STI-000742,Signature not verified,70.1,No,Yes,Not-Applicable,High,Verify electronic signature
+STI-000743,Signature not verified,48.8,No,Yes,Expired,High,Verify electronic signature
+STI-000744,Discrepancy flagged,17.8,Yes,Yes,Uploaded,Medium,Investigate discrepancy
+STI-000745,Archive issue,5.7,Yes,No,Expired,Medium,Correct archive status
+STI-000746,Archive issue,74.6,Yes,No,Expired,Medium,Correct archive status
+STI-000747,Other review required,16.6,Yes,No,Not-Applicable,Low,Manual compliance review
+STI-000748,Signature not verified,76.1,No,Yes,Not-Applicable,High,Verify electronic signature
+STI-000749,Signature not verified,81.5,No,No,Expired,High,Verify electronic signature
+STI-000750,Signature not verified,97.7,No,No,Pending-Encryption,High,Verify electronic signature
